@@ -1,4 +1,4 @@
-# 🛍️ Customer Behavior & Purchase Pattern Analysis | Statistical Analysis in Python
+# 🛍️ Customer Behavior & Purchase Pattern Analysis | Statistical Analysis 
 
 A statistical analysis of online retail transactions to understand purchase amounts, quantity patterns, outliers and country-wise sales.
 
